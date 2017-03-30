@@ -1,1 +1,2 @@
-Welcome to the cms wiki!
+* [[Development Setup]]
+* [[Deployment]]

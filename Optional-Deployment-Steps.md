@@ -42,5 +42,5 @@ The following optional steps can be followed to add extra services for deploymen
 * DMARC Analyzer (email checker)
   * Add DNS record for each domain with email
   * Send reports
-* [Google Analytics](google_analytics.md) (visitor statistics)
-* [Google Login](google_login.md)
+* [[Google Analytics]] (visitor statistics)
+* [[Google Login]]

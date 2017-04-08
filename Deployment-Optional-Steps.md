@@ -3,21 +3,7 @@ The following optional steps can be followed to add extra services for deploymen
 ## Amazon Web Services
 
 * [AWS Account](https://github.com/obduk/aws/wiki) settings
-* S3 (for storing files)
-  * Enable versioning
-  * Add lifecycle to delete old versions (if concerned about cost or sensitivity)
-  * Enable logging
-* CloudFront (for caching files)
-  * Distribution for caching S3 bucket
-  * Distribution for caching application assets
-  * Enable logging
-* RDS (Database alternative to heroku-postgresql)
-  * Verify SSL in URL `postgresql://username:password@url:5432/database?sslmode=verify-full&sslrootcert=db/amazon-rds-ca-cert.pem`
-  * Parameter Groups
-    * rds.force_ssl = 1
-  * Add CloudWatch alarms
 * SES (Email alternative to sendgrid)
-  * Add [policy](iam_ses_policy.json) to IAM user
   * Use DKIM
 
 ## Heroku Add-ons

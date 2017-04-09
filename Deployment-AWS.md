@@ -1,3 +1,5 @@
+Steps for using CloudFormation to automatically set up AWS services.
+
 1. Go to AWS CloudFormation
 1. For each item below in order:
     1. Select the region

@@ -18,6 +18,9 @@ The following optional steps can be followed to add extra services for deploymen
   * Heroku alerts
   * Profile > Time Zone
 * rollbar (error notifications)
+  * Settings > Project Access Tokens > Add rate limits
+  * Settings > Notifications > Enable Github Issues
+  * Settings > Source control > Enable Github
 * scheduler (job runner)
   * Add `./bin/rails runner 'DailyJob.perform_now'`
 

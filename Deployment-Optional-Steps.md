@@ -18,7 +18,11 @@ The following optional steps can be followed to add extra services for deploymen
   * Heroku alerts
   * Profile > Time Zone
 * rollbar (error notifications)
-  * Settings > Project Access Tokens > Add rate limits
+  * Settings > Project Access Tokens
+    * Add new Access Token
+      * Name post_client_item
+      * Just post_client_item permission
+    * Add rate limits to all tokens
   * Settings > Notifications > Enable Github Issues
   * Settings > Source control > Enable Github
 * scheduler (job runner)

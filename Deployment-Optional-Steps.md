@@ -9,24 +9,33 @@ The following optional steps can be followed to add extra services for deploymen
 ## Heroku Add-ons
 
 * loader.io (load testing)
-  * Schedule regular check
+  * Target host - add domain for the site
+  * Tests - new test
+    * Schedule regular check
 * newrelic (system metrics)
-  * Add Synthetics
-  * Add Alerts
+  * Synthetics
+    * Add ping check for each domain
+    * In advanced, verify SSL
+  * Alerts
+    * Add Policy for app with conditions
+      * APM > "Apdex < 0.9 for at least 5mins"
+      * Synthetics for each domain
 * papertrail (logging)
-  * Archive to S3
-  * Heroku alerts
-  * Profile > Time Zone
+  * Settngs
+    * Archives > set bucket name to backups bucket
+    * Profile > Time Zone
+  * Alerts
+    * Add email for Heroku
 * rollbar (error notifications)
-  * Settings > Project Access Tokens
-    * Add new Access Token
-      * Name post_client_item
-      * Just post_client_item permission
-    * Add rate limits to all tokens
-  * Settings > Notifications > Enable Github Issues
-  * Settings > Source control > Enable Github
+  * Settings
+    * Project Access Tokens
+      * Add new Access Token - Set name and permission to post_client_item
+      * Add rate limits to all tokens
+    * Notifications > Enable Github Issues
+    * Source control > Enable Github
 * scheduler (job runner)
   * Add `./bin/rails runner 'DailyJob.perform_now'`
+* scout
 
 ## Services
 

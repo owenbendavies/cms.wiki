@@ -1,0 +1,1 @@
+* Add `./bin/rails runner 'DailyJob.perform_now'`

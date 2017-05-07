@@ -35,7 +35,7 @@ The following optional steps can be followed to add extra services for deploymen
     * Source control > Enable Github
 * scheduler (job runner)
   * Add `./bin/rails runner 'DailyJob.perform_now'`
-* scout
+* [[scout]]
 
 ## Services
 

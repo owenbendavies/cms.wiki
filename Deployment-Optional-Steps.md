@@ -8,11 +8,11 @@ The following optional steps can be followed to add extra services for deploymen
 ## Heroku Add-ons
 
 * [[Loader]] - load testing
-* [[New Relic]] - system metrics
+* [[New Relic]] - application metrics
 * [[Papertrail]] - logging
 * [[Rollbar]] - error notifications
 * [[Heroku Scheduler]] - job runner
-* [[Scout]] - for system metrics
+* [[Scout]] - application metrics
 
 ## Services
 

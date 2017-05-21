@@ -5,8 +5,8 @@ Scout provides application monitoring and alerting.
 
 ## Instructions
 
-* Run `heroku addons:create scout`
-* Go to Scout
+* Run `heroku addons:create scout` to add
+* Run `heroku addons:open scout` to go to Scout
 * Go to Settings
   * Alerts - add the following
     * apdex <= 0.9 for 5 minutes

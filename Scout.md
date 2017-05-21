@@ -1,6 +1,11 @@
-Once Scout has been added, do the following:
+Scout provides application monitoring and alerting.
 
-* Settings
+* https://scoutapp.com/ 
+* https://elements.heroku.com/addons/scout
+
+* Run `heroku addons:create scout`
+* Go to Scout
+* Go to Settings
   * Alerts - add the following
     * apdex <= 0.9 for 5 minutes
     * response_time_average >= 30 for 5 minutes

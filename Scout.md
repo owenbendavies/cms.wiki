@@ -7,9 +7,8 @@ Scout provides application monitoring and alerting.
 
 * Run `heroku addons:create scout` to add
 * Run `heroku addons:open scout` to go to Scout
-* Go to Settings
-  * Alerts - add the following
-    * apdex <= 0.9 for 5 minutes
-    * response_time_average >= 30 for 5 minutes
-    * errors >= 1 for 5 minutes
-    * throughput >= xxx for 5 minutes
+* Go to Alerts and add the following conditions:
+  * apdex <= 0.9 for 5 minutes 
+  * response_time_average >= 30 for 5 minutes
+  * errors >= 1 for 5 minutes
+  * throughput >= xxx for 5 minutes

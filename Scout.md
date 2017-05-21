@@ -1,7 +1,9 @@
 Scout provides application monitoring and alerting.
 
-* https://scoutapp.com/ 
-* https://elements.heroku.com/addons/scout
+* Website: https://scoutapp.com/ 
+* Heroku add-on: https://elements.heroku.com/addons/scout
+
+## Instructions
 
 * Run `heroku addons:create scout`
 * Go to Scout

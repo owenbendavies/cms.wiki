@@ -14,10 +14,10 @@ Go to AWS CloudFormation and for each item in the table below follow these steps
 1. Create
 1. When complete, copy outputs to set in Heroku
 
-| template | region |
-|----------|--------|
-| [cloudformation/sns.json](https://github.com/obduk/cms/blob/master/cloudformation/sns.json) | all
-| [cloudformation/s3.json](https://github.com/obduk/cms/blob/master/cloudformation/s3.json)  | primary |
-| [cloudformation/rds.json](https://github.com/obduk/cms/blob/master/cloudformation/rds.json)  | primary |
-| [cloudformation/iam.json](https://github.com/obduk/cms/blob/master/cloudformation/iam.json)  | us-east-1 |
-| [cloudformation/cloudfront.json](https://github.com/obduk/cms/blob/master/cloudformation/cloudfront.json)  | us-east-1 |
+| template | region | purpose |
+|----------|--------|---------|
+| [cloudformation/sns.json](https://github.com/obduk/cms/blob/master/cloudformation/sns.json) | all | Used for notifications |
+| [cloudformation/s3.json](https://github.com/obduk/cms/blob/master/cloudformation/s3.json)  | primary | Used to store uploaded files |
+| [cloudformation/rds.json](https://github.com/obduk/cms/blob/master/cloudformation/rds.json)  | primary | Optional database instead of Heroku |
+| [cloudformation/iam.json](https://github.com/obduk/cms/blob/master/cloudformation/iam.json)  | us-east-1 | User access |
+| [cloudformation/cloudfront.json](https://github.com/obduk/cms/blob/master/cloudformation/cloudfront.json)  | us-east-1 | Optional to cache files |

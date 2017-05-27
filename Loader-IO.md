@@ -6,7 +6,7 @@ Loader IO provides load testing.
 ## Instructions
 
 * Run `heroku addons:create loaderio` to add
-* Run `heroku addons:open loaderio` to go to Scout
+* Run `heroku addons:open loaderio` to open in browser
 * Go to target host
   * Add new host
   * Verify via DNS

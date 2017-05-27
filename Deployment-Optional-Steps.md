@@ -7,7 +7,7 @@ The following optional steps can be followed to add extra services for deploymen
 
 ## Heroku Add-ons
 
-* [[Loader]] - load testing
+* [[Loader IO]] - load testing
 * [[New Relic]] - application monitoring
 * [[Papertrail]] - logging
 * [[Rollbar]] - error notifications

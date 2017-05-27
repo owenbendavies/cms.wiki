@@ -16,6 +16,6 @@ Papertrail provides logging storage and search.
   * Select platform errors
   * Create alert
   * Select Email
-  * Select 1 minute
+  * Select 10 minutes
   * Add email address
   * Create

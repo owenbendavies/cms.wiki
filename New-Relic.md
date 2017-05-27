@@ -6,7 +6,7 @@ New Relic provides application monitoring and alerting.
 ## Instructions
 
 * Run `heroku addons:create newrelic` to add
-* Run `heroku addons:open newrelic` to go to Scout
+* Run `heroku addons:open newrelic` to go to New Relic
 * Alerts
   * Go to Alert Policies
   * Add new

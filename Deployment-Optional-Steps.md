@@ -17,6 +17,6 @@ The following optional steps can be followed to add extra services for deploymen
 ## Services
 
 * [[Cloudflare]] - firewall
-* [[DMARC Analyzer]] - email checker
+* [[DMARC Analyzer]] - email delivery reports
 * [[Google Analytics]] - visitor statistics
 * [[Google Login]]

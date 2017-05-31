@@ -1,8 +1,21 @@
-Do the following to add more features to Google Analytics. After creating a property for each site, change the following settings:
+Google Analytics provides visitor statistics.
 
-* Property
-  * Settings
+* Website: https://analytics.google.com/
+
+## Instructions
+
+* Add property
+* Copy tracking ID and add to site settings
+* Go to Admin
+* Go to Property
+  * Property Settings
     * Enable Demographics
     * Use enhanced link attribution
   * Tracking Info
-    * Enable User-ID
+    * User-ID
+      * Enable User-ID
+* Go to Overview
+  * Select email
+    * Select PDF attachment
+    * Select monthly
+    * Put property name in body

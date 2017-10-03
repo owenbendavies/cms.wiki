@@ -5,5 +5,7 @@ Cloudflare provides a web proxy offering caching and a firewall.
 ## Instructions
 
 * Add site
-* Go to Crypto
-  * In SSL select full
+* In DNS
+  * Enable DNSSEC
+* In Crypto
+  * For SSL select full

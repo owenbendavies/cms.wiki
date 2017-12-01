@@ -4,8 +4,9 @@ Cloudflare provides a web proxy offering caching and a firewall.
 
 ## Instructions
 
-* Add site but **DO NOT** change DNS servers until SSL certificate is created (under Crypto) which can take 24 hours on free account!
+* Add site
 * Set up DNS entries
+* In Dashboard, advanced, pause the website until SSL certificate is created (under Crypto) which can take 24 hours on free account
 * In DNS
   * Enable DNSSEC
 * In Crypto

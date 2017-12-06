@@ -4,18 +4,18 @@ Google Analytics provides visitor statistics.
 
 ## Instructions
 
-* Add property
-* Copy tracking ID and add to site settings
-* Go to Admin
-  * Go to Property
-    * Property Settings
-      * Enable Demographics
-      * Use enhanced link attribution
-    * Tracking Info
-      * User-ID
-        * Enable User-ID
-* Go to Overview
-  * Select email
-    * Select PDF attachment
-    * Select monthly
-    * Put property name in body
+1. Add property
+1. Copy tracking ID and add to site settings
+1. Go to Admin
+    1. Go to Property
+        1. Property Settings
+            1. Enable Demographics
+            1. Use enhanced link attribution
+        1. Tracking Info
+            1. User-ID
+            1. Enable User-ID
+1. Go to Overview
+    1. Select email
+    1. Select PDF attachment
+    1. Select monthly
+    1. Put property name in body

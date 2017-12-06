@@ -4,5 +4,5 @@ DMARC Analyzer provides email delivery reports.
 
 ## Instructions
 
-* Add Domain and follow instructions
-* For policy, start with monitor, then when happy increase to quarantine or reject
+1. Add Domain and follow instructions
+1. For policy, start with monitor, then when happy increase to quarantine or reject

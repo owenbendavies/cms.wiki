@@ -5,22 +5,22 @@ Loader IO provides load testing.
 
 ## Instructions
 
-* Run `heroku addons:create loaderio` to add
-* Run `heroku addons:open loaderio` to open in browser
-* Go to target host
-  * Add new host
-  * Verify via DNS
-* Go to Tests
-  * Add new test
-  * In test settings
-    * Add name
-    * Select "clients per test"
-    * Set ~ 500 clients over 1 minute
-    * In advanced settings
-      * Set Error % to 1
-      * Set timeout to 2 seconds
-  * In client requests
-    * Method = get
-    * Protocol = https
-    * Path = '/home' or another page
-  * Schedule test
+1. Run `heroku addons:create loaderio` to add
+1. Run `heroku addons:open loaderio` to open in browser
+1. Go to target host
+    1. Add new host
+    1. Verify via DNS
+1. Go to Tests
+    1. Add new test
+    1. In test settings
+        1. Add name
+        1. Select "clients per test"
+        1. Set ~ 500 clients over 1 minute
+        1. In advanced settings
+            1. Set Error % to 1
+            1. Set timeout to 2 seconds
+    1. In client requests
+        1. Method = get
+        1. Protocol = https
+        1. Path = '/home' or another page
+    1. Schedule test

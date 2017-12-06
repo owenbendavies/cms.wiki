@@ -4,18 +4,18 @@ Papertrail provides logging storage and search.
 * Heroku add-on: https://elements.heroku.com/addons/papertrail
 ## Instructions
 
-* Run `heroku addons:create papertrail` to add
-* Run `heroku addons:open papertrail` to open in browser
-* Go to Settings
-  * In Profile set Time Zone
-  * In Archives
-    * Set S3 bucket
-    * Set bucket name to logs bucket
-    * Set path to "papertrail"
-* Go to Events
-  * Select platform errors
-  * Create alert
-  * Select Email
-  * Select 10 minutes
-  * Add email address
-  * Create
+1. Run `heroku addons:create papertrail` to add
+1. Run `heroku addons:open papertrail` to open in browser
+1. Go to Settings
+    1. In Profile set Time Zone
+    1. In Archives
+        1. Set S3 bucket
+        1. Set bucket name to logs bucket
+        1. Set path to "papertrail"
+1. Go to Events
+    1. Select platform errors
+    1. Create alert
+    1. Select Email
+    1. Select 10 minutes
+    1. Add email address
+    1. Create

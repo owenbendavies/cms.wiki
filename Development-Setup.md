@@ -9,3 +9,4 @@ To set up a development environment:
 1. `./bin/run` to spin up a development web server
 1. Visit http://cms.test:3000/ to access the site
 1. Visit http://cms.test:3000/emails to check development emails (e.g. forgot password emails)
+1. Visit http://cms.test:3000/swagger to view API docs

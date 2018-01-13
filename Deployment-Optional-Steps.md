@@ -2,7 +2,7 @@ The following optional steps can be followed to add extra services for deploymen
 
 ## Amazon Web Services
 
-* [AWS Account](https://github.com/obduk/aws/wiki) settings
+* [[AWS Account]] - Good practices for all AWS accounts
 * [[AWS SES]] - Email alternative to sendgrid
 
 ## Heroku Add-ons

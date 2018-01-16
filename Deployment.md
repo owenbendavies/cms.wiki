@@ -11,8 +11,7 @@ Steps deploy the application using AWS and Heroku.
     1. Create
     1. When complete, copy outputs to set in Heroku
 1. [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
-
-The following optional steps can be followed to add extra services.
+1. Follow the optional steps below to add extra services.
 
 ## Amazon Web Services
 

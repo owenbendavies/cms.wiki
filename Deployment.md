@@ -1,4 +1,4 @@
-Steps deploy the application using AWS and Heroku. 
+Steps to deploy the application using AWS and Heroku. 
 
 1. Choose a REGION, either United States (us-east-1) or Europe (eu-west-1)
 1. Choose an APP NAME (can only contain lowercase letters, numbers, and dashes)

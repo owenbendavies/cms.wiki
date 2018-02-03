@@ -7,7 +7,9 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 1. `vagrant up` to start a virtual machine
 1. `vagrant ssh` to log onto the virtual machine
 1. `cd /vagrant` to go to the repository
-1. `./bin/test` to run all tests or `./bin/test spec/models/user_spec.rb` to run one test or folder
+1. `./bin/test` to run all tests
+1. `./bin/test spec/models/user_spec.rb` to run one test or folder
+1. `./bin/quality` to run code quality checks
 1. `./bin/run` to spin up a development web server
 1. Visit http://cms.test:3000/ to access the site
 1. Visit http://cms.test:3000/emails to check development emails (e.g. forgot password emails)

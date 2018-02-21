@@ -2,18 +2,15 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 
 # Development setup
 
-1. Download [Vagrant](https://www.vagrantup.com/)
-1. Download [VirtualBox](https://www.virtualbox.org/)
-1. `vagrant up` to start a virtual machine
-1. `vagrant ssh` to log onto the virtual machine
-1. `cd /vagrant` to go to the repository
-1. `./bin/test` to run all tests
-1. `./bin/test spec/models/user_spec.rb` to run one test or folder
-1. `./bin/quality` to run code quality checks
-1. `./bin/run` to spin up a development web server
-1. Visit http://cms.test:3000/ to access the site
-1. Visit http://cms.test:3000/emails to check development emails (e.g. forgot password emails)
-1. Visit http://cms.test:3000/swagger to view API docs
+1. Download [Docker](https://www.docker.com/community-edition) or `brew cask install docker`
+1. `docker-compose run app ./bin/setup` to set up the server
+1. `docker-compose run app ./bin/test` to run all tests
+1. `docker-compose run app ./bin/test spec/models/user_spec.rb` to run one test or folder
+1. `docker-compose run app ./bin/quality` to run code quality checks
+1. `docker-compose up` to start the development server
+1. Visit http://localhost:3000/ to access the site
+1. Visit http://localhost:3000/emails to check development emails (e.g. forgot password emails)
+1. Visit http://localhost:3000/swagger to view API docs
 
 # Deployment
 

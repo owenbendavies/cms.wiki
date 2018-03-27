@@ -1,15 +1,21 @@
 A Content Management System (CMS) written with Ruby on Rails. Although it is a working project, it was not created with the intention of being a production system. Instead this has been my practice project over the years, used for testing new ideas.
 
-# Development setup
+# Development setup for Mac
 
-1. Download [Docker](https://www.docker.com/community-edition) or `brew cask install docker`
-1. `docker-compose run app ./bin/setup` to set up the server
-1. `docker-compose run app ./bin/test` to run all tests
-1. `docker-compose run app ./bin/test spec/models/user_spec.rb` to run one test or folder
-1. `docker-compose run app ./bin/quality` to run code quality checks
-1. `docker-compose up` to start the development server
+1. Install Homebrew from https://brew.sh/
+1. `brew install imagemagick node postgresql qt@5.5 rbenv` to install dependencies
+1. `brew link --force qt@5.5` to set up QT for tests
+1. `brew cask install docker` to install docker
+
+# Development
+
+1. `docker-compose up -d` to start services
+1. `./bin/setup` to set up the system
+1. `./bin/test` to run all tests
+1. `./bin/test spec/models/user_spec.rb` to run one test or folder
+1. `./bin/quality` to run code quality checks
 1. Visit http://localhost:3000/ to access the site
-1. Visit http://localhost:3000/emails to check development emails (e.g. forgot password emails)
+1. Visit http://localhost:1080/ to check development emails (e.g. forgot password emails)
 1. Visit http://localhost:3000/swagger to view API docs
 
 # Deployment

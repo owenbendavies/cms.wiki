@@ -3,7 +3,7 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 # Development setup for Mac
 
 1. Install Homebrew from https://brew.sh/
-1. `brew install imagemagick node postgresql rbenv` to install dependencies
+1. `brew install imagemagick node postgresql rbenv yarn` to install dependencies
 1. `brew cask install docker` to install docker
 
 # Development

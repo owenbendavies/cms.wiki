@@ -26,7 +26,7 @@ Steps to deploy the application using AWS and Heroku.
 1. Go to AWS CloudFormation
     1. Select the REGION
     1. Create a new stack
-    1. Upload [cloudformation.yaml](https://github.com/obduk/cms/blob/master/cloudformation.yaml)
+    1. Upload [cloudformation/app.yaml](https://github.com/obduk/cms/blob/master/cloudformation/app.yaml)
     1. Set stack name to APP NAME
     1. Select the capabilities tick box
     1. Create
@@ -37,6 +37,8 @@ Steps to deploy the application using AWS and Heroku.
 ### Amazon Web Services
 
 * [[AWS Account]] - Good practices for all AWS accounts
+* [[AWS CloudTrail]] - Track account user activity and API usage
+* [[AWS Config]] - AWS account resource versioning
 * [[AWS SES]] - Email alternative to sendgrid
 
 ### Heroku Add-ons

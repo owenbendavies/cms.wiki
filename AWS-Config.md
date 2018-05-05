@@ -11,4 +11,4 @@ AWS Config adds account resource versioning
 1. The stack name will be used for the S3 bucket, so choose something globally unique which contains only lowercase letters, numbers, and dashes, e.g. "companyname-aws-config"
 1. Select the capabilities tick box
 1. Create
-1. Go to every other region you use, and repeat
+1. Go to every other region you use and repeat

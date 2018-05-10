@@ -15,7 +15,7 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 1. `./bin/quality` to run code quality checks
 1. Visit http://localhost:3000/ to access the site
 1. Visit http://localhost:1080/ to check development emails (e.g. forgot password emails)
-1. Visit http://localhost:3000/swagger to view API docs
+1. Visit http://localhost:8080/ to view API docs
 
 # Deployment
 

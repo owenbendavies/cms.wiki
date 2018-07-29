@@ -31,6 +31,7 @@ Steps to deploy the application using AWS and Heroku.
     1. Select the capabilities tick box
     1. Create
     1. When complete, copy outputs to set in Heroku
+1. [[AWS Cognito]] - Set up users.
 1. [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 1. Follow the optional steps below to add extra services.
 

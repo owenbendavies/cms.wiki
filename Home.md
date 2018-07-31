@@ -31,7 +31,8 @@ Steps to deploy the application using AWS and Heroku.
     1. Select the capabilities tick box
     1. Create
     1. When complete, copy outputs to set in Heroku
-1. [[AWS Cognito]] - Set up users.
+1. [[AWS Cognito]] - User management.
+1. [[AWS SES]] - Email sending.
 1. [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 1. Follow the optional steps below to add extra services.
 
@@ -40,7 +41,6 @@ Steps to deploy the application using AWS and Heroku.
 * [[AWS Account]] - Good practices for all AWS accounts
 * [[AWS CloudTrail]] - Track account user activity and API usage
 * [[AWS Config]] - AWS account resource versioning
-* [[AWS SES]] - Email alternative to sendgrid
 
 ### Heroku Add-ons
 

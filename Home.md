@@ -23,14 +23,7 @@ Steps to deploy the application using AWS and Heroku.
 
 1. Choose a REGION, either United States (us-east-1) or Europe (eu-west-1)
 1. Choose an APP NAME (can only contain lowercase letters, numbers, and dashes)
-1. Go to AWS CloudFormation
-    1. Select the REGION
-    1. Create a new stack
-    1. Upload [cloudformation/app.yaml](https://github.com/obduk/cms/blob/master/cloudformation/app.yaml)
-    1. Set stack name to APP NAME
-    1. Select the capabilities tick box
-    1. Create
-    1. When complete, copy outputs to set in Heroku
+1. [[AWS CloudFormation]] - provisions AWS services.
 1. [[AWS Cognito]] - User management.
 1. [[AWS SES]] - Email sending.
 1. [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)

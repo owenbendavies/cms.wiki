@@ -24,8 +24,8 @@ Steps to deploy the application using AWS and Heroku.
 1. Choose a REGION, either United States (us-east-1) or Europe (eu-west-1)
 1. Choose an APP NAME (can only contain lowercase letters, numbers, and dashes)
 1. [[AWS CloudFormation]] - provisions AWS services.
-1. [[AWS Cognito]] - User management.
 1. [[AWS SES]] - Email sending.
+1. [[AWS Cognito]] - User management.
 1. [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 1. Follow the optional steps below to add extra services.
 

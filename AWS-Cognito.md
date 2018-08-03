@@ -5,6 +5,7 @@ AWS Cognito manages users.
 ## Instructions
 
 1. Go to AWS Cognito user pool
+1. Select the REGION
 1. Users and Groups
     1. Create groups 'admin', 'sysadmin' and domains, e.g. 'www.example.com'
     1. Create user then add to groups
@@ -14,4 +15,4 @@ AWS Cognito manages users.
     1. Set signout urls `https://www.example.com/`
     1. Enable Authorization code grant
     1. Enable all Allowed OAuth Scopes
-1. Domain name set then copy value
+1. Set a Domain name then copy value to set in Heroku

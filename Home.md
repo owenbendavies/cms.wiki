@@ -1,21 +1,23 @@
 A Content Management System (CMS) written with Ruby on Rails. Although it is a working project, it was not created with the intention of being a production system. Instead this has been my practice project over the years, used for testing new ideas.
 
-# Development setup for Mac
-
-1. Install Homebrew from https://brew.sh/
-1. `brew install imagemagick node postgresql rbenv yarn` to install dependencies
-1. `brew cask install docker` to install docker
-
 # Development
 
-1. `docker-compose up -d` to start services
-1. `./bin/setup` to set up the system
-1. `./bin/test` to run all tests
-1. `./bin/test spec/models/user_spec.rb` to run one test or folder
-1. `./bin/quality` to run code quality checks
-1. Visit http://localhost:3000/ to access the site
-1. Visit http://localhost:1080/ to check development emails (e.g. forgot password emails)
-1. Visit http://localhost:8080/ to view API docs
+1. Mac installation 
+    1. Install Homebrew from https://brew.sh/
+    1. `brew install imagemagick node postgresql rbenv yarn` to install dependencies
+    1. `brew cask install docker` to install docker
+1. Setup
+    1. `docker-compose up -d` to start services
+    1. `./bin/setup` to set up the system
+1. Test
+    1. `./bin/test` to run all tests
+    1. `./bin/test spec/models/user_spec.rb` to run one test or folder
+    1. `./bin/quality` to run code quality checks
+1. Local server
+    1. `./bin/run` to start services
+    1. Visit http://localhost:3000/ to access the site
+    1. Visit http://localhost:1080/ to check emails
+    1. Visit http://localhost:8080/ to view API docs
 
 # Deployment
 
@@ -27,7 +29,8 @@ Steps to deploy the application using AWS and Heroku.
 1. [[AWS SES]] - Email sending.
 1. [[AWS Cognito]] - User management.
 1. [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
-1. Follow the optional steps below to add extra services.
+
+# Deployment optional services
 
 ### Amazon Web Services
 

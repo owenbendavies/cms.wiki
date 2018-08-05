@@ -4,7 +4,7 @@ AWS CloudFormation provisions AWS services.
 
 ## Instructions
 
-1 Go to AWS CloudFormation
+1. Go to AWS CloudFormation
 1. Select the REGION
 1. Create a new stack
 1. Upload [cloudformation/app.yaml](https://github.com/obduk/cms/blob/master/cloudformation/app.yaml)

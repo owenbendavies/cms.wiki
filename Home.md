@@ -6,11 +6,8 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 
 1. https://brew.sh/ to install Homebrew
 1. `brew install imagemagick node postgresql rbenv yarn` to install dependencies
-1. `brew cask install docker` to install docker
-
-### Setup
-
-1. `docker-compose up -d` to start services
+1. `brew services start postgresql` to start database
+1. `createuser --createdb postgres` to create database user
 1. `./bin/setup` to set up the system
 
 ### Test
@@ -23,8 +20,7 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 
 1. `./bin/run` to start services
 1. http://localhost:3000/ to access the site
-1. http://localhost:1080/ to check emails
-1. http://localhost:8080/ to view API docs
+1. http://localhost:3000/swagger to view API docs
 
 # Deployment
 

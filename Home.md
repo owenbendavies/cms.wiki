@@ -20,7 +20,6 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 
 1. `./bin/run` to start services
 1. http://localhost:3000/ to access the site
-1. http://localhost:3000/swagger to view API docs
 1. http://localhost:3000/graphiql to view GraphQL api
 
 # Deployment

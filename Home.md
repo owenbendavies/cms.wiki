@@ -8,6 +8,7 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 1. `brew install imagemagick node postgresql rbenv yarn` to install dependencies
 1. `brew services start postgresql` to start database
 1. `createuser --createdb postgres` to create database user
+1. `rbenv install` to install ruby version
 1. `./bin/setup` to set up the system
 
 ### Test

@@ -56,5 +56,4 @@ Steps to deploy the application using AWS and Heroku.
 * [[Cloudflare]] - firewall
 * [[DMARC Analyzer]] - email delivery reports
 * [[Google Analytics]] - visitor statistics
-* [[Google Login]]
 

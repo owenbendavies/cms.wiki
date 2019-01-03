@@ -12,8 +12,8 @@ Google Analytics provides visitor statistics.
             1. Enable Demographics
             1. Use enhanced link attribution
         1. Tracking Info
-            1. User-ID
-            1. Enable User-ID
+            1. Data Collection: Enable Advertising Reporting Features
+            1. User-ID: Enable User-ID
 1. Go to Overview
     1. Select email
     1. Select PDF attachment

@@ -44,8 +44,6 @@ Steps to deploy the application using AWS and Heroku.
 
 ### Heroku Add-ons
 
-* [[Heroku Addon Loader IO]] - load testing
-* [[Heroku Addon New Relic]] - application monitoring
 * [[Heroku Addon Papertrail]] - logging
 * [[Heroku Addon Rollbar]] - error notifications
 * [[Heroku Addon Scheduler]] - job runner

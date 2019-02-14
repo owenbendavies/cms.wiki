@@ -5,7 +5,7 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 ### Mac installation 
 
 1. https://brew.sh/ to install Homebrew
-1. `brew install imagemagick node postgresql rbenv yarn` to install dependencies
+1. `brew install heroku imagemagick node postgresql rbenv yarn` to install dependencies
 1. `brew services start --all` to start database
 1. `createuser --createdb postgres` to create database user
 1. `rbenv install` to install ruby version

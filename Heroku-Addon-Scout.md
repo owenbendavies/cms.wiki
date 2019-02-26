@@ -5,7 +5,6 @@ Scout provides application monitoring and alerting.
 
 ## Instructions
 
-1. Run `heroku addons:create scout` to add
 1. Run `heroku addons:open scout` to open in browser
 1. Go to Alerts
     1. In Alert conditions add the following conditions:

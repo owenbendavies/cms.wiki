@@ -4,7 +4,6 @@ Papertrail provides logging storage and search.
 * Heroku add-on: https://elements.heroku.com/addons/papertrail
 ## Instructions
 
-1. Run `heroku addons:create papertrail` to add
 1. Run `heroku addons:open papertrail` to open in browser
 1. Go to Settings
     1. In Profile set Time Zone

@@ -5,7 +5,6 @@ Rollbar provides error notifications.
 
 ## Instructions
 
-1. Run `heroku addons:create rollbar` to add
 1. Run `heroku addons:open rollbar` to open in browser
 1. Go to Settings
     1. Go to Project Access Tokens

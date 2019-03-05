@@ -1,9 +1,6 @@
 AWS CloudTrail tracks account user activity and API usage.
 
-* Website: https://aws.amazon.com/cloudtrail/
-
-## Instructions
-
+1. Go to AWS console
 1. Go to AWS CloudFormation
 1. Go to US East (N. Virginia) region
 1. Create a new stack

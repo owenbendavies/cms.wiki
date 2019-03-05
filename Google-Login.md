@@ -1,9 +1,6 @@
 Google login enables users to log in with their Google account.
 
-* Website: https://console.developers.google.com
-
-## Instructions
-
+1. Go to https://console.developers.google.com
 1. Go to 'Credentials'
 1. Create a new project
 1. Go to 'OAuth consent screen'

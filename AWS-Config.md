@@ -1,9 +1,6 @@
 AWS Config adds account resource versioning
 
-* Website: https://aws.amazon.com/config/
-
-## Instructions
-
+1. Go to AWS console
 1. Go to AWS CloudFormation
 1. Go to US East (N. Virginia) region
 1. Create a new stack

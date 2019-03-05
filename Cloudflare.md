@@ -1,9 +1,6 @@
 Cloudflare provides a web proxy offering caching and a firewall.
 
-* Website: https://www.cloudflare.com/
-
-## Instructions
-
+1. Go to https://www.cloudflare.com/
 1. Add site
 1. Set up DNS entries
 1. In Dashboard, advanced, pause the website until SSL certificate is created (under Crypto) which can take 24 hours on free account

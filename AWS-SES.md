@@ -1,9 +1,6 @@
 AWS Simple Email Service (SES) is a email delivery service.
 
-* Website: https://aws.amazon.com/ses/
-
-## Instructions
-
+1. Go to AWS console
 1. Go to AWS Simple Email Service
 1. Select the REGION
 1. Add new domain and select Generate DKIM Settings

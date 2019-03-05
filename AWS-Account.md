@@ -1,7 +1,6 @@
 Good practices for all AWS accounts.
 
-## Instructions
-
+* Go to AWS console
 * My Account
   * Set "Alternate Contacts" to be used for various notifications
 * My Billing

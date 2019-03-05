@@ -1,9 +1,6 @@
 Google Analytics provides visitor statistics.
 
-* Website: https://analytics.google.com/
-
-## Instructions
-
+1. Go to https://analytics.google.com/
 1. Add property
 1. Copy tracking ID and add to site settings
 1. Go to Admin

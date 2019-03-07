@@ -8,13 +8,9 @@ A Content Management System (CMS) written with Ruby on Rails. Although it is a w
 
 Instructions for manual steps to configure services:
 
-### Amazon Web Services
-
 * [[AWS Account]] - Good practices for all AWS accounts
-* [[AWS CloudTrail]] - Track account user activity and API usage
-* [[AWS Cognito]] - User management.
-* [[AWS Config]] - AWS account resource versioning
-* [[AWS SES]] - Email sending.
+* [[Cloudflare]] - firewall
+* [[Google Analytics]] - visitor statistics
 
 ### Heroku Add-ons
 
@@ -22,8 +18,3 @@ Instructions for manual steps to configure services:
 * [[Heroku Addon Rollbar]] - error notifications
 * [[Heroku Addon Scheduler]] - job runner
 * [[Heroku Addon Scout]] - application monitoring
-
-### Services
-
-* [[Cloudflare]] - firewall
-* [[Google Analytics]] - visitor statistics

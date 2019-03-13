@@ -1,5 +1,3 @@
-## Deployment
-
 Instructions for manual steps to configure services:
 
 * [[AWS Account]] - Good practices for all AWS accounts

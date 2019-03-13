@@ -1,7 +1,3 @@
-## Development
-
-[Development instructions](https://github.com/obduk/cms/blob/master/README.md)
-
 ## Deployment
 
 Instructions for manual steps to configure services:

@@ -19,7 +19,7 @@ Good practices for all AWS accounts.
 To create regular database backups
 
 ```
-heroku pg:backups:schedule --at '02:00 UTC' --app company-cms-production
+heroku pg:backups:schedule --at '02:00 UTC' --app obduk-cms-production
 ```
 
 ## Heroku Addon Rollbar

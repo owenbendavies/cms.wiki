@@ -2,21 +2,14 @@ Instructions for manual steps to configure services
 
 ## AWS Account
 
-Good practices for all AWS accounts.
-
 * Go to AWS console
-* My Account and set "Alternate Contacts" to be used for various notifications
-* My Billing
-  * Create "Budgets" to limit total spend
-  * In "Preferences" turn on "Receive PDF Invoice By Email"
-* Trusted Advisor (security suggestions)
-  * Fix any issues it finds
-  * In "Preferences" turn on email notifications
-* IAM (Identity and Access Management) and fix any bad security status
+* Go to Billing
+  * Create budgets to limit total spend
+  * In preferences turn on "Receive PDF Invoice By Email"
+* Go to Trusted Advisor and fix any issues it finds
+* Go to IAM and fix any bad security status
 
 ## Heroku Addon PostgreSQL
-
-To create regular database backups
 
 ```
 heroku pg:backups:schedule --at '02:00 UTC' --app obduk-cms-production
@@ -24,31 +17,24 @@ heroku pg:backups:schedule --at '02:00 UTC' --app obduk-cms-production
 
 ## Heroku Addon Rollbar
 
-Rollbar provides error notifications.
-
-1. Open addon from Heroku app
-1. In Settings
-    * In General select a Timezone
-    * In Project Access Tokens copy post_client_item token and run:\
-      `heroku config:set ROLLBAR_CLIENT_TOKEN=xxx`
-    * In Source control enable Github
+1. Open Rollbar from Heroku app
+1. Go to Settings
+1. In General select a Timezone
+1. In Project Access Tokens copy post_client_item token and run:\
+   `heroku config:set ROLLBAR_CLIENT_TOKEN=xxx`
+1. In Source control enable Github
 
 ## Heroku Addon Scheduler
 
-Heroku Scheduler adds the ability to run regular jobs.
-
-1. Open addon from Heroku app
+1. Open Heroku Scheduler from Heroku app
 1. Add new job
 1. Set command to `./bin/rails runner 'DailyJob.perform_now'`
 1. Set frequency to daily
 
 ## Heroku Addon Scout
 
-Scout provides application monitoring and alerting.
-
-1. Open addon from Heroku app
+1. Open Scout from Heroku app
 1. Go to Alerts
-    1. In Alert conditions set up some conditions
-    1. In Notification Groups add some channels
-1. Go to app Settings
-    1. Set up Github integration
+    * Add alert conditions set up some conditions
+    * Add notification groups add some channels
+1. Go to app settings and set up Github integration

@@ -2,12 +2,12 @@ Instructions for manual steps to configure services
 
 ## AWS Account
 
-* Go to AWS console
-* Go to Billing
-  * Create budgets to limit total spend
-  * In preferences turn on "Receive PDF Invoice By Email"
-* Go to Trusted Advisor and fix any issues it finds
-* Go to IAM and fix any bad security status
+1. Go to AWS console
+1. Go to billing
+1. Create budgets to limit total spend
+1. In preferences turn on "Receive PDF Invoice By Email"
+1. Go to trusted advisor and fix any issues
+1. Go to IAM and fix any issues
 
 ## Heroku Addon PostgreSQL
 
@@ -19,10 +19,13 @@ heroku pg:backups:schedule --at '02:00 UTC' --app obduk-cms-production
 
 1. Open Rollbar from Heroku app
 1. Go to Settings
-1. In General select a Timezone
-1. In Project Access Tokens copy post_client_item token and run:\
-   `heroku config:set ROLLBAR_CLIENT_TOKEN=xxx`
-1. In Source control enable Github
+1. In general select a timezone
+1. In source control enable Github
+1. In project access tokens copy post_client_item token and run the following:
+
+```shell
+heroku config:set --app obduk-cms-production ROLLBAR_CLIENT_TOKEN=xxx
+```
 
 ## Heroku Addon Scheduler
 
@@ -34,7 +37,5 @@ heroku pg:backups:schedule --at '02:00 UTC' --app obduk-cms-production
 ## Heroku Addon Scout
 
 1. Open Scout from Heroku app
-1. Go to Alerts
-    * Add alert conditions set up some conditions
-    * Add notification groups add some channels
+1. Go to alerts and set conditions, groups and channels
 1. Go to app settings and set up Github integration

@@ -23,7 +23,7 @@ heroku pg:backups:schedule --at '02:00 UTC' --app obduk-cms-production
 1. In source control enable Github
 1. In project access tokens copy post_client_item token and run the following:
 
-```shell
+```
 heroku config:set --app obduk-cms-production ROLLBAR_CLIENT_TOKEN=xxx
 ```
 

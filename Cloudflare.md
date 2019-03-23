@@ -2,8 +2,6 @@ Cloudflare provides a web proxy offering caching and a firewall.
 
 1. Go to https://www.cloudflare.com/
 1. Add site
-1. Set up DNS entries
-1. In Dashboard, advanced, pause the website until SSL certificate is created (under Crypto) which can take 24 hours on free account
 1. In DNS
     1. Enable DNSSEC
 1. In Crypto
@@ -15,9 +13,3 @@ Cloudflare provides a web proxy offering caching and a firewall.
         1. Apply HSTS policy to subdomains  = On
         1. Preload = On
         1. No-Sniff Header = On
-1. In Page Rules
-    1. Create new page rule
-    1. url = `example.com/*`
-    1. setting = Forwarding URL
-    1. status code = 301
-    1. destination url = `https://www.example.com/$1`

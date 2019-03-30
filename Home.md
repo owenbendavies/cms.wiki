@@ -15,6 +15,7 @@ Instructions for manual steps to configure services
 1. `gcloud projects create ${CLOUDSDK_CORE_PROJECT}`
 1. `gcloud iam service-accounts create terraform --display-name "Terraform runner account"`
 1. `gcloud iam service-accounts keys create /tmp/gcloud_credentials.json --iam-account terraform@${CLOUDSDK_CORE_PROJECT}.iam.gserviceaccount.com`
+1. `gcloud projects add-iam-policy-binding ${CLOUDSDK_CORE_PROJECT} --member serviceAccount:terraform@${CLOUDSDK_CORE_PROJECT}.iam.gserviceaccount.com --role roles/editor`
 1. In CircleCI context add GCLOUD_KEYFILE_JSON with the contexts of credentials file in
 1. Go to monitoring and create a StackDriver workspace
 

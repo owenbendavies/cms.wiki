@@ -9,6 +9,14 @@ Instructions for manual steps to configure services
 1. Go to trusted advisor and fix any issues
 1. Go to IAM and fix any issues
 
+## Google Cloud
+
+1. `export CLOUDSDK_CORE_PROJECT=obduk-cms-staging`
+1. `gcloud projects create ${CLOUDSDK_CORE_PROJECT}`
+1. `gcloud iam service-accounts create terraform --display-name "Terraform runner account"`
+1. `gcloud iam service-accounts keys create /tmp/gcloud_credentials.json --iam-account terraform@${CLOUDSDK_CORE_PROJECT}.iam.gserviceaccount.com`
+1. In CircleCI context add GCLOUD_KEYFILE_JSON with the contexts of credentials file in
+
 ## Heroku Addon PostgreSQL
 
 ```
